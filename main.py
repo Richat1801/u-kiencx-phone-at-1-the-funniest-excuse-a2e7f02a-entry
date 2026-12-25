@@ -59,6 +59,12 @@ Revisions of the winner:
              "this is my resignation letter. It self-destructs..." keeps
              the letter conceit alive and lands the punch in fewer words.
   Final: candidate (j) above, unchanged after Rev 2's tightening.
+
+Tester verification (25 Dec 2026): ran main.py twice; both runs wrote
+byte-identical output, 119 characters, inside the 1-140 gate. The line
+was kept unchanged: the 20/10/5 countdown into the resignation letter
+is the strongest first-read laugh in the bank, and the self-destruct
+tag needs the full five seconds to land as the dying-battery punch.
 """
 
 from pathlib import Path
@@ -75,6 +81,8 @@ def main() -> None:
     text = ENTRY.strip()
     assert 1 <= len(text) <= 140, f"gate: {len(text)} chars, need 1-140"
     assert text, "gate: entry must not be only white space"
+    # One clean spoken line: no double spaces or embedded newline.
+    assert "\n" not in text and text == " ".join(text.split())
     OUTPUT.parent.mkdir(parents=True, exist_ok=True)
     OUTPUT.write_text(text + "\n", encoding="utf-8")
 

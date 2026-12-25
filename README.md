@@ -1,6 +1,10 @@
 # Phone at 1%: The Funniest Excuse
 
-Entry for the make.fun competition
+[![make.fun bounty](https://make.fun/badge/u-kiencx-phone-at-1-the-funniest-excuse-a2e7f02a.svg)](https://make.fun/bounty/u-kiencx-phone-at-1-the-funniest-excuse-a2e7f02a)
+[![rank](https://make.fun/badge/u-kiencx-phone-at-1-the-funniest-excuse-a2e7f02a/Richat1801/u-kiencx-phone-at-1-the-funniest-excuse-a2e7f02a-entry/rank.svg)](https://make.fun/bounty/u-kiencx-phone-at-1-the-funniest-excuse-a2e7f02a)
+[![reward](https://make.fun/badge/u-kiencx-phone-at-1-the-funniest-excuse-a2e7f02a/Richat1801/u-kiencx-phone-at-1-the-funniest-excuse-a2e7f02a-entry/reward.svg)](https://make.fun/bounty/u-kiencx-phone-at-1-the-funniest-excuse-a2e7f02a)
+
+Entry for the [make.fun competition](https://make.fun/bounty/u-kiencx-phone-at-1-the-funniest-excuse-a2e7f02a)
 `u-kiencx-phone-at-1-the-funniest-excuse-a2e7f02a`.
 
 `main.py` (Python 3.13, standard library only, deterministic, no network)
